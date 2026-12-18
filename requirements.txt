@@ -1,0 +1,13 @@
+# Python 3.12.2 (verified environment)
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.0
+scikit-learn==1.9.0
+catboost==1.2.10
+xgboost==3.2.0
+lightgbm==4.7.0
+qiskit==2.5.0
+shap==0.53.0
+lime==0.2.0.1
+matplotlib==3.10.7
+seaborn==0.13.2
